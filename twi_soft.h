@@ -170,8 +170,8 @@
         #include <avr/interrupt.h>
     #endif
 
-    #include "../../../common/defines/TWI_defines.h"
-    #include "../../../common/enums/TWI_enums.h"
+    #include "../../common/defines/TWI_defines.h"
+    #include "../../common/enums/TWI_enums.h"
 
     /**
      * @defgroup TWI_Control_Macros Software TWI (I2C) Control Macros
